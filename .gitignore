@@ -1,0 +1,33 @@
+# Compiled Java classes
+out/
+*.class
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# JAR files (keep the SQLite driver as it's needed)
+# lib/sqlite-jdbc-3.50.3.0.jar
+
+# Batch files (optional - you can include them if you want)
+# compile_and_run.bat
